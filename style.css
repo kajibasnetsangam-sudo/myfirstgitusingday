@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'poppins',sans-serif;
+    background: antiquewhite;
+    color:#333;
+    line-height: 1.5;
+}
+
+header{
+    background: #333;
+    color:#fff;
+    padding: 1rem 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin:auto;
+}
+
+nav h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    color: chartreuse;
+    text-decoration: underline;
+}
+
+.hero{
+    padding: 4rem 2rem;
+    text-align: center;
+    background: #007bff;
+    color: white;
+    font-size: 1.5rem;
+}
+.hero h2{
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.about{
+    background-color: rgb(104, 69, 69);
+    padding-top: 2rem;
+    border-bottom-left-radius:2rem ;
+    border-bottom-right-radius: 2rem;
+}
+
+.about , .projects , .contact {
+    padding: 4rem 2rem;
+    max-width: 80%;
+    margin: auto;
+}
+
+.about h2, .projects h2, .contact h2{
+    text-align: center;
+    margin-bottom: 1rem;
+
+}
+
+.project-container{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.project-card{
+    background-color: rgb(52, 145, 145);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow:0 0 5px 5px rgb(190, 39, 39);
+}
+
+.contact p{
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+footer{
+        background: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.business-card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.business-card{
+    display: flex;
+    flex-direction: row;
+    width: 600px;
+    height: 300px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(80, 20, 149, 0.15);
+    overflow: hidden;
+}
+
+.card-image{
+    width: 40%;
+}
+
+.card-image img{
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card-details{
+    width: 60%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.card-details h2{
+    font-size: 24px;
+    margin-bottom: 8px;
+    justify-content: center;
+}
+
+.card-details h4{
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 16px;
+    color: #777;
+
+}
+
+.card-details p{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+
+}
+
+.card-details .email,
+.card-details .phone{
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+.contact p{
+    text-align: center;
+    margin: 0.5rem 0;
+}
